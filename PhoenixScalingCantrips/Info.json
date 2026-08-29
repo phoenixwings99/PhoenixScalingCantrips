@@ -9,6 +9,6 @@
   "EntryMethod": "PhoenixScalingCantrips.Main.Load",
   "HomePage": "",
   "Repository": "https://github.com/phoenixwings99/PhoenixScalingCantrips",
-  "LoadAfter": "CharacterOptionsPlus"
+  "LoadAfter": [ "CharacterOptionsPlus" ]
 
 }
